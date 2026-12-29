@@ -1,0 +1,13 @@
+.build/
+.swiftpm/
+dist/
+cache/
+DerivedData/
+xcuserdata/
+*.xcuserstate
+.DS_Store
+.env
+.env.*
+*.sqlite*
+*.xcresult/
+*.profraw

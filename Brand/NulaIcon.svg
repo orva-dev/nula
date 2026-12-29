@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024" fill="none">
+  <rect x="100" y="100" width="824" height="824" rx="185" fill="#FFFFFF" stroke="#000000" stroke-opacity="0.065" stroke-width="4"/>
+  <path fill-rule="evenodd" clip-rule="evenodd" d="M512 246C365.092 246 246 365.092 246 512C246 658.908 365.092 778 512 778C658.908 778 778 658.908 778 512C778 365.092 658.908 246 512 246ZM558 396C470.739 396 400 466.739 400 554C400 641.261 470.739 712 558 712C645.261 712 716 641.261 716 554C716 466.739 645.261 396 558 396Z" fill="#0B0C0E"/>
+</svg>
