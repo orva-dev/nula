@@ -1,47 +1,8 @@
-<div align="center">
+![Nula](Docs/media/Cover-en.jpg)
 
-<img src="Brand/NulaIcon-1024.png" width="96" height="96" alt="Nula" />
+English · [Русский](README.ru.md) · [Download](https://github.com/orva-dev/nula/releases/latest)
 
-# Nula
-
-**Zero ads. Zero trackers. Zero clutter. A native macOS browser in 3.6 MB.**
-
-English · [Русский](README.ru.md) · [Download v1.0.0](https://github.com/orva-dev/nula/releases/latest)
-
-![macOS 15+](https://img.shields.io/badge/macOS-15%2B-141413?style=flat-square)
-![SwiftUI + WebKit](https://img.shields.io/badge/SwiftUI_%2B_WebKit-Zero_Dependencies-0B0C0E?style=flat-square)
-![App Size](https://img.shields.io/badge/DMG-3.6_MB-141413?style=flat-square)
-![Ad & Tracker Shield](https://img.shields.io/badge/Turtlecute-100%25-16A34A?style=flat-square)
-![License: MIT](https://img.shields.io/badge/License-MIT-141413?style=flat-square)
-
-<br />
-
-<img src="Docs/media/hero-en.jpg" width="100%" alt="Nula Browser on macOS" />
-
-</div>
-
----
-
-Nula (from *null*) is a minimalist macOS browser built purely with **SwiftUI, AppKit, and WebKit** - no Electron, no Chromium fork, no third-party SwiftPM dependencies. Every megabyte and every pixel earns its place: a floating auto-hide sidebar, native C++ WebKit content blocking, local-first storage, and a calm canvas that gets out of the way of the web.
-
-<br />
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <img src="Docs/media/editorial-eclipse.jpg" width="100%" alt="Nula Eclipse Zero design philosophy" />
-      <br />
-      <strong>Pure Geometry, Zero Chrome Noise</strong><br />
-      No AI sidebars, no news feeds, no shopping popups, no telemetry. Nula opens to a single debossed Eclipse Zero mark and a focused search capsule.
-    </td>
-    <td width="50%" valign="top">
-      <img src="Docs/media/editorial-privacy.jpg" width="100%" alt="Nula native WebKit privacy shield" />
-      <br />
-      <strong>Compiled C++ Privacy Shield</strong><br />
-      158+ tracker, analytics, ad-network, and telemetry domains compiled directly into WebKit's native <code>WKContentRuleList</code> DFA engine plus URL tracking-parameter stripping.
-    </td>
-  </tr>
-</table>
+Nula is a WebKit browser for macOS 15 or later. It blocks ads and trackers. Move the pointer to the left edge of the window to reveal your tabs. The sidebar slides over the page so the text stays in place.
 
 ## Themes & Orbital Wallpapers
 

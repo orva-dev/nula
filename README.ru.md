@@ -1,47 +1,8 @@
-<div align="center">
+![Nula](Docs/media/Cover-ru.jpg)
 
-<img src="Brand/NulaIcon-1024.png" width="96" height="96" alt="Nula" />
+[English](README.md) · Русский · [Скачать](https://github.com/orva-dev/nula/releases/latest)
 
-# Nula
-
-**Ноль рекламы. Ноль трекеров. Ноль визуального шума. Нативный браузер для macOS весом 3,6 МБ.**
-
-[English](README.md) · Русский · [Скачать v1.0.0](https://github.com/orva-dev/nula/releases/latest)
-
-![macOS 15+](https://img.shields.io/badge/macOS-15%2B-141413?style=flat-square)
-![SwiftUI + WebKit](https://img.shields.io/badge/SwiftUI_%2B_WebKit-Без_зависимостей-0B0C0E?style=flat-square)
-![Размер DMG](https://img.shields.io/badge/DMG-3.6_MB-141413?style=flat-square)
-![Защита от трекеров](https://img.shields.io/badge/Turtlecute-100%25-16A34A?style=flat-square)
-![Лицензия: MIT](https://img.shields.io/badge/License-MIT-141413?style=flat-square)
-
-<br />
-
-<img src="Docs/media/hero-ru.jpg" width="100%" alt="Браузер Nula для macOS" />
-
-</div>
-
----
-
-**Nula** (от *null*) - минималистичный нативный браузер для macOS, написанный целиком на **SwiftUI, AppKit и WebKit**. Без Electron, без тяжёлого форка Chromium и без единой сторонней SwiftPM-зависимости. Внутри только нужное: выдвижной стеклянный сайдбар без дёргания страницы, нативный C++ блокировщик рекламы в движке WebKit, локальное хранение данных и чистый интерфейс, который не отвлекает от работы.
-
-<br />
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <img src="Docs/media/editorial-eclipse.jpg" width="100%" alt="Дизайн-философия Nula" />
-      <br />
-      <strong>Чистая геометрия, ноль лишнего</strong><br />
-      Никаких навязанных ИИ-панелей, лент новостей, промо-баннеров и телеметрии. На стартовом экране только вдавленный знак Eclipse Zero и поисковая строка.
-    </td>
-    <td width="50%" valign="top">
-      <img src="Docs/media/editorial-privacy.jpg" width="100%" alt="Встроенная защита Nula на уровне WebKit" />
-      <br />
-      <strong>Нативный щит на C++ внутри WebKit</strong><br />
-      Более 158 доменов рекламы, аналитики и трекеров компилируются напрямую в DFA-движок <code>WKContentRuleList</code>, а URL-трекеры вырезаются до загрузки страницы.
-    </td>
-  </tr>
-</table>
+Nula - браузер на WebKit для macOS 15 и новее. Браузер блокирует рекламу и трекеры. Подведи курсор к левому краю окна, чтобы увидеть вкладки. Боковая панель открывается поверх страницы, поэтому текст остаётся на месте.
 
 ## Темы и космические обои
 
